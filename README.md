@@ -1,16 +1,16 @@
-## Hi there 👋
+# 你好，我是 xuz3871-afk
 
-<!--
-**xuz3871-afk/xuz3871-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 个人主页。
 
-Here are some ideas to get you started:
+## 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 我是一个建筑师，喜欢建模、多媒体、数字交互等一类题材，也喜欢金融跟科技。
+- 我正在做一个包含多个子agengt的AI建筑设计工作流。
+
+## 技能
+
+- 我不懂任何编程语言。
+
+## 联系
+
+- GitHub: [@xuz3871-afk](https://github.com/xuz3871-afk)
